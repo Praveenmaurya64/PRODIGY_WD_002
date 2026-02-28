@@ -1,6 +1,6 @@
 body {
     font-family: 'Arial', sans-serif;
-    background: linear-gradient(135deg, #0f0f23, #1a1a2e);
+    background: linear-gradient(135deg, #ff9a56, #ff6b6b, #c44569);
     color: #fff;
     margin: 0;
     padding: 0;
@@ -26,7 +26,7 @@ body {
 }
 
 .progress-ring__circle-bg {
-    stroke: #333;
+    stroke: rgba(255, 255, 255, 0.2);
 }
 
 .progress-ring__circle {
@@ -35,18 +35,18 @@ body {
 }
 
 .progress-ring__circle--hours {
-    stroke: #ff6b6b;
-    filter: drop-shadow(0 0 10px #ff6b6b);
+    stroke: #ffd93d;
+    filter: drop-shadow(0 0 10px #ffd93d);
 }
 
 .progress-ring__circle--minutes {
-    stroke: #00ff2a;
-    filter: drop-shadow(0 0 10px #00ff2a);
+    stroke: #6bcb77;
+    filter: drop-shadow(0 0 10px #6bcb77);
 }
 
 .progress-ring__circle--seconds {
-    stroke: #45b7d1;
-    filter: drop-shadow(0 0 10px #45b7d1);
+    stroke: #4d96ff;
+    filter: drop-shadow(0 0 10px #4d96ff);
 }
 
 .time-display {
@@ -64,7 +64,7 @@ body {
 }
 
 button {
-    background: linear-gradient(45deg, #667eea, #764ba2);
+    background: linear-gradient(45deg, #ff9a56, #ff6b6b);
     border: none;
     color: white;
     padding: 10px 20px;
@@ -74,7 +74,7 @@ button {
     font-size: 1rem;
     transition: all 0.3s ease;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
-    filter: drop-shadow(0 0 10px #45b7d1);
+    filter: drop-shadow(0 0 10px #ff6b6b);
 }
 
 button:hover {
@@ -101,7 +101,7 @@ button:active {
 }
 
 .lap-list li {
-    background: rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.15);
     margin: 5px 0;
     padding: 10px;
     border-radius: 10px;
